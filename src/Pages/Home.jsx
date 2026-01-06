@@ -1,6 +1,6 @@
 import HeroSection from "../components/HeroSection";
 import Services from "../components/Services";
-import Truested from "../components/Truested";
+import Trusted from "../components/Trusted";
 
 function Home(){
 
@@ -8,8 +8,8 @@ function Home(){
         <div>
             <h1>Home page it is</h1>
             <HeroSection title="Rohit Store"/>
-            {/* <Services/> */}
-            <Truested/>
+            <Services/>
+            <Trusted/>
         </div>
     )
 }

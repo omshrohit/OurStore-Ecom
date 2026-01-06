@@ -16,7 +16,7 @@ function Button({
             
             onClick={onClick}
             disabled={disabled}
-            className={`px-4 py-2 rounded-md text-white ${disabled ? `bg-gray-500 cursor-not-allowed`: `${varients[varient]}`} `}
+            className={`px-4 py-2 rounded-md text-white font-sans font-[500] ${disabled ? `bg-gray-500 cursor-not-allowed`: `${varients[varient]}`} `}
             >{text}</button>
         </>
     )
